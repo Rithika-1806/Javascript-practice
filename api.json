@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Rithika",
+    "age": 20,
+    "department": "CSE"
+  },
+  {
+    "id": 2,
+    "name": "Alice",
+    "age": 21,
+    "department": "IT"
+  },
+  {
+    "id": 3,
+    "name": "Bob",
+    "age": 22,
+    "department": "ECE"
+  }
+]

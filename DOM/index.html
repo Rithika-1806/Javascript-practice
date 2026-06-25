@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Selectors</title>
+</head>
+<body>
+    <h1>Hello</h1>
+
+    <h1 id="id">Id</h1>
+    <h2 class="class">Class1</h2>
+    <h2 class="class">Class2</h2>
+    <p>Paragraph</p>
+
+    <script>
+        // ID
+        let heading = document.getElementById("id");
+        heading.innerText = "First Text";
+        heading.style.color = "lightpink";
+        heading.innerHTML = "<p>First</p>";
+
+        // CLASS NAME
+        let para = document.getElementsByClassName("class");
+
+        for(let element of para){
+            element.style.backgroundColor = "lightpink";
+        }
+
+        // TAG NAME
+        let paragraph = document.getElementsByTagName("p");
+        console.log(paragraph);
+
+        paragraph[1].textContent = "Text Changed";
+
+        // QUERY SELECTOR
+        let query1 = document.querySelector("#id");
+        query1.style.color = "green";
+        query1.style.backgroundColor = "lightblue";
+
+        // QUERY SELECTOR ALL
+        let query2 = document.querySelectorAll(".class");
+
+        
+
+        for(let i in query2){
+            element.style.display = "flex";
+            element.style.justifyContent = "center";
+        }
+    </script>
+</body>
+</html>
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Hello</h1>
+
+    <h1 id="id">Id</h1>
+    <h2 class="class">Class1</h2>
+    <h2 class="class">Class2</h2>
+    <p>Paragraph</p>
+    <script>
+         //console.log(document);
+        //console.log(document.head);
+        //console.log(document.body);
+        //console.log(document.scripts); 
+
+
+        // ID
+        let heading=document.getElementById("id");
+        heading.innerText="First Text"; // changing the content
+        heading.style.color="lightpink"; //changing color of text
+        heading.innerHTML="<p>First</p>"; // changing the tag
+
+        //CLASSNAME
+        let para = document.getElementsByClassName("class");
+        for(let i in para){
+            para[i].style.backgroundColor='lightpink';
+        }
+        //tag name
+        let paragraph= document.getElementsByTagName("p");
+       console.log(paragraph);
+        
+             paragraph[1].textContent="Text Changed";
+       
+
+             //QUERY SELECTOR
+           let query1=  document.querySelector("#id");
+           query1.style.color="green";
+           query1.style.backgroundColor="lightblue";
+             //QUERY SELECTOR ALL
+            let query2=document.querySelectorAll(".class");
+            query2.style.display="flex";
+            query2.style.justofyContent="center";
+
+
+    </script>
+</body>
+</html> -->

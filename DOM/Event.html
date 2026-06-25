@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="p1">para 1</p>
+    <p id="p2">para 2</p>
+    <p id="p3">para 3</p>
+
+    <input>
+    <script>
+        para1=document.getElementById("p1");
+        para1.addEventListener("mouseover",()=>{
+            para1.style.color="red";
+            para1.style.backgroundColor="yellow";
+        })
+        para1.addEventListener("mouseout",()=>{
+            para1.style.color="blue";
+        })
+
+        let para2=document.getElementById("p2");
+        para2.addEventListener("click",()=>{
+            para2.style.color="purple";
+        })
+
+        let input = document.getElementById("inp");
+        input.addEventListener("input",(e)=>{
+            console.log(e.target);
+        })
+    </script>
+</body>
+</html>
